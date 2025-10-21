@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.menu{
+    width: 100%;
+    height: 70px;
+    background-color: darkslategray;
+    display: flex;
+}
+.nav {
+    display: flex;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 20px;
+}
+a {
+    text-decoration: none;
+    text-transform: none;
+}
+.enlases {
+    display: flex;
+    align-items: center;
+    padding-left: 400px;
+    gap: 22px;
+    
+}
+.buscar{
+    background: #0004;
+    width:100px;
+    height: 44px;
+    border-radius: 10px;
+
+}
+.button {
+    display: flex;
+    align-items: center;
+    padding-left: 180px;
+    gap: 30px;
+}
+.inicio {
+    background-color: #000a;
+    border-radius: 10px;
+    height: 40px;
+    width: 200px;
+}
+.sesion {
+    background-color: #000a;
+    border-radius: 10px;
+    height: 40px;
+    width: 150px;
+}
+a {
+    text-transform: none;
+    text-transform: none;
+    color: white;
+}
+.box {
+    background: linear-gradient(darkslategray,#000f);
+    width: 100%;
+    height: 565px;
+}
+.text {
+    display: block;
+    padding-top: 50px;
+    text-align: center;
+}
+.loging {
+    border-radius: 20px;
+    padding:30px;
+    margin: auto;
+    width: 40%;
+    height: 400px;
+    background-color: darkslategray;
+}
+input {
+    margin-bottom: 30px;
+    background: #0004;
+    text-align: center;
+    border-radius: 10px;
+    width: 100%;
+    height: 40px;
+}
+.line {
+    gap: 20px;
+    text-align: center;
+    display:inline-flex
+}
+.caja {
+    width: 120px;
+    height: 20px;
+
+}
+.boton {
+    height: 40px;
+    width: 100%;
+    border-radius: 20px;
+    background:#0004 ;
+}
+span {
+    text-align: center;
+}
+.boxpadre {
+    padding-top: 30px;
+    padding-left: px;
+    width: 100%;
+    display: flex;
+    height: 10px;
+    gap: 40px;
+}
+.box1 {
+    border-radius: 15px;
+    width: 50%;
+    height: 60px;
+    background: #0004;
+}
+.box2 {
+    border-radius: 15px;
+    width: 50%;
+    height: 60px;
+    background: #0004;
+}
+.texto {
+    padding-top: 20px;
+    display: block;
+}
+h1 {
+    letter-spacing: 2px;
+    color: white;
+    font-size: 32px;
+    font-family: castellar;
+}
+h2 {
+    color: white;
+    font-size: 28px;
+    font-family: sans-serif;
+}
+h3 {
+    font-family: sans-serif;
+    font-weight: 100;
+    color: lightgray;
+    font-size: 16px;
+}
+h4 {
+    font-family: sans-serif;
+    color: gray;
+    font-size: 14px;
+}

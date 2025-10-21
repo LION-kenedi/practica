@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.menu {
+    width: 100%;
+    height: 70px;
+    background:darkslategray;
+}
+.nav {
+    display: flex;
+    padding-top: 8px;
+}
+.logo {
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.enlases {
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    gap: 20px;
+}
+.icono {
+    border-radius: 45%;
+    width: 60px;
+    height: 60px;
+    border: 2px;
+}
+.buscar {
+    display: flex;
+    align-items: center;
+    padding-left: 300px;
+}
+.busqueda {
+    text-align: center;
+    border-radius: 10px;
+    background-color: #0004;
+    height: 30px;
+    width: 250px;
+}
+.yo {
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+}
+.box {
+    background:linear-gradient(darkslategray, #000f);
+    width: 100%;
+    height: 1600px;
+}
+a {
+    text-decoration: none;
+    text-transform: none;
+    color: aqua;
+}
+.text {
+    width: 100%;
+    padding-left: 204px;
+    padding-top: 50px;
+    display: block;
+}
+.detalle {
+    margin: auto;
+    margin-top: 20px;
+    width: 72%;
+    height: 1100px;
+    background:#0008;
+    padding: 30px;
+    border-radius: 20px;
+}
+.info {
+    padding-left: 300px;
+}
+.botton {
+    border-radius: 10px;
+    height: 40px;
+    width: 130px;
+    background: #0004;
+    color: white;
+}
+.subtitulo {
+    display: block;
+    width: 100%;
+    padding-top: 50px;
+}
+.parrafo {
+    padding-top: 20px;
+    text-align: left
+
+}
+.lista {
+    display: flex;
+    padding-top: 12px;
+    gap: 20px;
+}
+.list {
+    padding-top: 20px;
+}
+img {
+    height: 22px;
+    width: 22px;
+}
+.botton1 {
+    border-radius: 10px;
+    height: 40px;
+    width: 140px;
+    background: #0004;
+    color: white;
+    margin-top: 20px;
+    margin-left: 780px;
+}
+h1 {
+    letter-spacing: 2px;
+    color: white;
+    font-size: 32px;
+    font-family: castellar;
+}
+h2 {
+    color: white;
+    font-size: 28px;
+    font-family: sans-serif;
+}
+h3 {
+    font-family: sans-serif;
+    font-weight: 100;
+    color: lightgray;
+    font-size: 16px;
+}
+h4 {
+    font-family: sans-serif;
+    color: gray;
+    font-size: 14px;
+}

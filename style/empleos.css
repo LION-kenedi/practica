@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.menu {
+    width: 100%;
+    height: 70px;
+    background:darkslategray;
+}
+.nav {
+    display: flex;
+    padding-top: 8px;
+}
+.logo {
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+ }
+.enlases {
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    gap: 20px;
+}
+.icono {
+    border-radius: 45%;
+    width: 60px;
+    height: 60px;
+    border: 2px;
+}
+.yo {
+    display: flex;
+    align-items: center;
+    padding-left: 450px;
+}
+ .box {
+    background:linear-gradient(darkslategray, #000f);
+    width: 100%;
+    height: 1280px;
+}
+.titulo {
+    text-align: center;
+    padding-top: 60px;
+} 
+.info {
+    margin: auto;
+    margin-top:20px;
+    width: 80%;
+    height: 1025px;
+}
+.buscar {
+    width: 90%;
+    height: 40px;
+    background:#0002;
+    text-align: center;
+    border-radius: 10px;
+}
+.button {
+    width: 102px;
+    height:40px;
+    background: #0004;
+    border-radius: 10px;
+}
+.option1 {
+    background: #0004;
+    color: #fff4;
+    border-radius: 10px;
+    height: 40px; 
+    width: 110px;
+    margin-top: 15px;
+    text-align: center;
+}
+.option2 {
+    background: #0004;
+    color: #fff4;
+    border-radius: 10px;
+    height: 40px;
+    width: 110px;
+    text-align: center; 
+    margin-left: 6px;
+}
+.option3 {
+    background: #0004;
+    color: #fff4;
+    border-radius: 10px;
+    height: 40px; 
+    width: 140px;
+    text-align: center;
+    margin-left: 6px;
+}
+.option4 {
+    background: #0004;
+    color: #fff4;
+    border-radius: 10px;
+    height: 40px;
+    width: 150px;
+    text-align: center; 
+    margin-left: 6px;
+}
+.date {
+    box-sizing: border-box;
+    width: 100%;
+    height: 900px;
+}
+.tabla {
+    border-radius: 2px;
+    box-sizing: border-box;
+}
+.borde {
+    box-sizing: border-box;
+    padding-left: 20px;
+    padding-top: 20px;
+    border-left: none;
+    border-right: none;
+}
+.tabla {
+    box-sizing: border-box;
+    width: 100%;
+    height: 600px;
+    border-radius: 10px;
+    border-color: lightslategray;
+}
+.paginacion {
+    text-align: center;
+    padding-top: 30px;
+}
+a {
+    text-decoration: none;
+    outline: none;
+    color: white;
+}
+h1 {
+    letter-spacing: 2px;
+    color: white;
+    font-size: 50px;
+    font-family: castellar;
+}
+h2 {
+    color: white;
+    font-size: 34px;
+    font-family: sans-serif;
+}
+h3 {
+    font-family: sans-serif;
+    font-weight: 100;
+    color: antiquewhite;
+    font-size: 22px;
+}
+h4 {
+    font-family: sans-serif;
+    color: gray;
+    font-size: 15px;
+}
